@@ -13,14 +13,14 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "papers/GraphStreamAlgorithmsASurvey.pdf",
-                "page": 2,
-                "left": -8,
-                "top": 435,
-                "zoom": 1.8455882352941178
+                "file": "papers/SparseSpanners.pdf",
+                "page": 5,
+                "left": -7,
+                "top": 644,
+                "zoom": 2.4134615384615383
               },
               "icon": "lucide-file-text",
-              "title": "GraphStreamAlgorithmsASurvey"
+              "title": "SparseSpanners"
             }
           }
         ]
@@ -193,10 +193,11 @@
   },
   "active": "6b3d28ccfe152d68",
   "lastOpenFiles": [
+    "papers/GraphStreamAlgorithmsASurvey.pdf",
+    "papers/StreamingAlgorithmsAndGraphConnectivity.pdf",
+    "papers/SparseSpanners.pdf",
     "Sparse Spanner deterministic approximation algorithm for Percolation Centrality.md",
     "papers/PercolationCentrality.pdf",
-    "papers/GraphStreamAlgorithmsASurvey.pdf",
-    "papers/SparseSpanners.pdf",
     "topics/Sparse Spanners.md",
     "papers/DataStreamsAlgorithmsAndApplications.pdf",
     "topics/Percolation Centrality.md",
